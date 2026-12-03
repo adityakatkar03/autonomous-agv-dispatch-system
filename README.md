@@ -30,7 +30,7 @@ The system consists of:
 - **Admin System:** Centralized application, database and dispatch scheduler hosted on an admin laptop.
 - **Communication:** Local Wi-Fi network and MQTT messaging.
 
-[Insert System Architecture Diagram Here]
+![System Architecture Diagram](block.jpeg)
 
 ## 4. My Contribution
 
@@ -48,14 +48,14 @@ Independently handled the technical development of the project, including:
 
 Mechanical design and development of the AGV chassis, component arrangement and mounting provisions.
 
-[Insert CAD Isometric View]
+![CAD Isometric View](iso.png)
 
 
 ## 6. Electronics & Hardware Integration
 
 Integration of the controller, motor drivers, sensors, power system and communication hardware.
 
-[Insert Circuit Overview]
+![Circuit](crt.jpeg)
 
 **Major Components:**
 - ESP32 Development Board
@@ -82,7 +82,7 @@ User Interface and application in under devlopment.
 
 Mechanical assembly, electronics integration and functional testing of the AGV prototype.
 
-[Insert Final AGV Photograph]
+![Final AGV Photograph](ASM.jpeg)
 
 testing of assembly is pending.
 
