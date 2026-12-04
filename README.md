@@ -1,5 +1,5 @@
 # autonomous-agv-dispatch-system
-Design and development of a Distributed Multi-Station Dispatch System for Autonomous Material Transport
+Design and Development of a Distributed Multi-Station Dispatch System for Autonomous Material Transport
 # Distributed Multi-Station Dispatch System for Autonomous Material Transport
 
 **Project Type:** Final-Year Mechatronics Engineering Project  
